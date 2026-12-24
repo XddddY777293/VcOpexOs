@@ -1,0 +1,9 @@
+*.o
+vcopex_os
+app_prueba
+*.vcdb
+*.vcz
+.vc_shadow
+.vcopex_pkgs
+mega_reporte_sistema.txt
+indice_maestro.txt
