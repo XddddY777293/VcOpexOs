@@ -11,3 +11,6 @@ Sistema operativo experimental en espacio de usuario disenado desde cero con **C
 
 ## Compilacion rapida (macOS x86_64)
 nasm -f macho64 kernel_asm.asm -o kernel_asm.o && g++ -std=c++17 -O2 main.cpp gps_mac.mm kernel_asm.o -o vcopex_os && ./vcopex_os
+
+> **Note for English speakers:** VcOpexOs is natively crafted in Spanish for the Hispanic developer community. However, **Pull Requests for English localization/translations are warmly welcomed!** Feel free to fork the repository and contribute
+> 
